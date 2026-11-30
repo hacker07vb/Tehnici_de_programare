@@ -1,0 +1,16 @@
+{
+  "url_final": "https://cybercor.org/",
+  "cod_de_stare": 200,
+  "titlu": "CYBERCOR",
+  "adresa_ip": "104.21.91.71",
+  "redirectionari": [
+    "301 -> https://cybercor.org/"
+  ],
+  "scor_securitate": "3/5",
+  "zile_certificat": 62,
+  "legaturi_interne": 1,
+  "legaturi_externe": 0,
+  "cai_interzise": [
+    "/"
+  ]
+}
