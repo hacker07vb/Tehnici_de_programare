@@ -1,0 +1,6 @@
+{
+  "intrare": "probe/mesaj.txt",
+  "strat": "base64 -> base64 -> hex",
+  "numar_straturi": 3,
+  "rezultat": "FLAG{straturi_de_encoding}"
+}
